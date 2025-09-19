@@ -1,0 +1,12 @@
+{
+  "name": "factory-pattern-demo",
+  "version": "1.0.0",
+  "description": "Demonstração do padrão Factory com Providers em Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "type": "module",
+  "author": "",
+  "license": "MIT"
+}
